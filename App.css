@@ -1,0 +1,101 @@
+
+/* 🌍 Page Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  color: #333;
+}
+
+/* 📦 Container */
+.container {
+  text-align: center;
+  padding: 30px;
+}
+
+/* 🏷 Title */
+.title {
+  color: #0d47a1;
+}
+
+/* 📦 Card Design */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin: 20px auto;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ✏️ Input Fields */
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #90caf9;
+  background-color: #f5faff;
+  color: #000; /* clearly visible text */
+}
+
+/* 🔘 Button */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d47a1;
+}
+
+/* ❌ Delete Button */
+.delete {
+  background: #e53935;
+}
+
+.delete:hover {
+  background: #b71c1c;
+}
+
+/* 📊 Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+/* 🧾 Table Header */
+th {
+  background-color: #1976d2;
+  color: white;
+  border: 2px solid #0d47a1;
+  padding: 10px;
+}
+
+/* 📊 Table Data */
+td {
+  background-color: #ffffff; /* white for clarity */
+  color: #000; /* strong visible text */
+  border: 2px solid #90caf9; /* clear border */
+  padding: 10px;
+}
+
+/* 📊 Row Hover Effect */
+tr:hover td {
+  background-color: #e3f2fd;
+}
+
+/* 💰 Total Text */
+.total {
+  margin-top: 15px;
+  color: #2e7d32;
+}
+/* 🌍 Full background image */
+body {
+background-color: rgb(233, 233, 109);
+}
